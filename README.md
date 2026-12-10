@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg"><img src="assets/profile/stack-light.svg" width="100%" alt="Stack: Frontend: React, Next.js, TypeScript, Tailwind CSS, Material UI; Mobile: React Native, Expo, iOS, Android; Backend: Node.js, Express, Python; Data: PostgreSQL, Supabase, MySQL, SQL Server; Infra: Docker, Linux, GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg"><img src="assets/profile/stack-light.svg" width="100%" alt="Stack: AI: Claude Code, Codex, Antigravity (always tuning models, harnesses, IDEs &amp; ADEs); Frontend: React, Next.js, TypeScript, Tailwind CSS, Material UI; Mobile: React Native, Expo, iOS, Android; Backend: Node.js, Express, Python; Data: PostgreSQL, Supabase, MySQL, SQL Server; Infra: AWS, Docker, Linux, GitHub Actions"></picture>
 </p>
 
 <p align="center">

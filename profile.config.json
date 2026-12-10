@@ -96,6 +96,15 @@
   ],
   "stack": [
     {
+      "group": "AI",
+      "items": [
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "note": "always tuning models, harnesses, IDEs & ADEs"
+    },
+    {
       "group": "Frontend",
       "items": [
         "React",
@@ -134,6 +143,7 @@
     {
       "group": "Infra",
       "items": [
+        "AWS",
         "Docker",
         "Linux",
         "GitHub Actions"

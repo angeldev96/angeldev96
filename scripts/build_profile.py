@@ -47,6 +47,7 @@ BRAND = {
     "React Native": "#61dafb", "Expo": None, "iOS": None, "Android": "#3ddc84", "Node.js": "#5fa04e",
     "Express": None, "Python": "#f2c230", "PostgreSQL": "#4169e1", "Supabase": "#3ecf8e", "MySQL": "#4479a1",
     "SQL Server": "#cc2927", "Docker": "#2496ed", "Linux": "#e8b512", "GitHub Actions": "#2088ff",
+    "AWS": "#ff9900", "Claude Code": "#d97757", "Codex": None, "Antigravity": "#4285f4",
 }
 
 _ids = itertools.count()
@@ -396,9 +397,12 @@ def stack(t):
         d.raw(f'<g class="fu" style="{st}">')
         for it in g["items"]:
             x += d.pill(x, y, it, 12, 26, dot=BRAND.get(it) or t["muted"], text_color="text") + 8
+        if g.get("note"):
+            d.text(x + 6, y + 17.5, esc(g["note"]), 13, "sans-400", "subtle")
         d.raw("</g>")
     h = y0 + len(groups) * rh + PAD - 16
-    label = "Stack: " + "; ".join(f"{g['group']}: {', '.join(g['items'])}" for g in groups)
+    label = "Stack: " + "; ".join(
+        f"{g['group']}: {', '.join(g['items'])}" + (f" ({g['note']})" if g.get("note") else "") for g in groups)
     return d.svg(W, h, label), label
 
 
